@@ -468,7 +468,7 @@ def render_verification_editor_html(initial_code: str, initial_hidden_code: str,
 def render_onlatest_warning_markdown() -> str:
     return (
         "> [!WARNING]\n"
-        "> The following example verifies only on the latest [VerCors development version](https://github.com/utwente-fmt/vercors/tree/dev), "
+        "> The following example works only on the latest [VerCors development version](https://github.com/utwente-fmt/vercors/tree/dev), "
         "not on the version currently used by the online verifier."
     )
 
